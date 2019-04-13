@@ -28,3 +28,4 @@ The spotify remote control web-app should implement:
 - preconfigured categories for playlists
 - ways to configure playlist-options (shuffle mode etc.) per dash-button
 - nested categories are **not** allowed
+- dash-buttons should be global, not per user
