@@ -25,3 +25,4 @@ The spotify remote control web-app should implement:
 - ways to sort / categorize the dash buttons (e.g. "combat", "forest", ...)
 - a function to play a selected playlist / dash-button on a specified device (e.g. Computer, Smartphone, etc.)
 - ways to manage devices (i.e. discover devices, select active device, set default device etc.)
+- preconfigured categories for playlists
