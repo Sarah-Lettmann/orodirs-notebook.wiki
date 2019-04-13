@@ -12,4 +12,4 @@ This includes (but is not limited to):
 - pages to summerize the core D&D lore
 - checklists for starting a game session or wrapping a session up
 - a game master space (each player can have it) where they can maintain and develop their own story
-- this campaign pages can contain hidden sections (part no one should know abour yet) and visible section which enables the players to review the story
+- this _campaign pages_ can contain hidden sections (parts no one should know about yet) and visible sections which enable the players to review the story
