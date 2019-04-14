@@ -22,6 +22,7 @@ The wiki should include:
 ## Stoftwarestack
 - vagrant
 - composer
+- gulp
 - laravel
 - twig
 - vue
