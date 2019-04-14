@@ -6,7 +6,7 @@ This project intents to contain
 # Requirements
 This includes (but is not limited to) the following requirements.
 
-## wiki
+## Wiki
 The wiki should include:
 - a _personal page_ for every player where they can edit, expand and review their background story
 - a section of the character page that contains extended information only visible to the current active game master
@@ -17,3 +17,12 @@ The wiki should include:
 - checklists for starting a game session or wrapping a session up
 - a _game master space_ (each player can have it) where they can maintain and develop their own story
 - this _campaign pages_ can contain hidden sections (parts no one should know about yet) and visible sections which enable the players to review the story
+- an admin page where the admins can manage users, groups and permissions
+
+## Stoftwarestack
+- vagrant
+- composer
+- laravel
+- twig
+- vue
+- sass
